@@ -98,16 +98,10 @@ I'm a computer engineer from Addis Ababa, Ethiopia (BSc, Addis Ababa Institute o
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YeshiwasT&layout=compact&hide_border=true" alt="Top languages"/>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=YeshiwasT&theme=dark&hide_border=true&hide_current_streak=true&hide_longest_streak=true">
-    <img src="https://streak-stats.demolab.com?user=YeshiwasT&hide_border=true&hide_current_streak=true&hide_longest_streak=true" alt="GitHub contributions"/>
-  </picture>
-</p>
 
 <p align="center">
   <a href="https://leetcode.com/u/yeshiwas_tikimu/">
-    <img src="https://leetcard.jacoblin.cool/yeshiwas_tikimu?theme=light&font=Inter&ext=heatmap" alt="LeetCode stats"/>
+    <img src="https://leetcard.jacoblin.cool/yeshiwas_tikimu?theme=light&font=Inter" alt="LeetCode stats"/>
   </a>
 </p>
 
