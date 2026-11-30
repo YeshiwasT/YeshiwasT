@@ -99,7 +99,10 @@ I'm a computer engineer from Addis Ababa, Ethiopia (BSc, Addis Ababa Institute o
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YeshiwasT&hide_border=true" alt="GitHub streak"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=YeshiwasT&theme=dark&hide_border=true&hide_current_streak=true&hide_longest_streak=true">
+    <img src="https://streak-stats.demolab.com?user=YeshiwasT&hide_border=true&hide_current_streak=true&hide_longest_streak=true" alt="GitHub contributions"/>
+  </picture>
 </p>
 
 <p align="center">
