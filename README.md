@@ -91,18 +91,19 @@ I'm a computer engineer from Addis Ababa, Ethiopia (BSc, Addis Ababa Institute o
 
 ---
 
-## 📊 GitHub stats
+## 📊 GitHub and Leetcode stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YeshiwasT&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
+ 
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YeshiwasT&layout=compact&hide_border=true" alt="Top languages"/>
+  <a href="https://leetcode.com/u/yeshiwas_tikimu/">
+    <img src="https://leetcard.jacoblin.cool/yeshiwas_tikimu?theme=light&font=Inter" alt="LeetCode stats"/>
+  </a>
 </p>
 
 
 <p align="center">
-  <a href="https://leetcode.com/u/yeshiwas_tikimu/">
-    <img src="https://leetcard.jacoblin.cool/yeshiwas_tikimu?theme=light&font=Inter" alt="LeetCode stats"/>
-  </a>
+  
 </p>
 
 ---
